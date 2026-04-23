@@ -1,0 +1,5 @@
+requests
+chromadb
+pyyaml
+pydantic
+langfuse
